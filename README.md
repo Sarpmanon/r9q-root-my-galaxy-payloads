@@ -41,9 +41,9 @@ to use in the app. The app endpoint change consists only of:
 
 ```kotlin
 private const val COMMIT_API_URL =
-    "https://api.github.com/repos/YOUR_NAME/YOUR_REPO/git/ref/heads/main"
+    "https://github.com/Sarpmanon/r9q-root-my-galaxy-payloads"
 private const val RAW_REPOSITORY =
-    "https://raw.githubusercontent.com/YOUR_NAME/YOUR_REPO"
+    "https://github.com/Sarpmanon/r9q-root-my-galaxy-payloads"
 ```
 
 Publish this Git repository with `main` as its default branch. No generated
